@@ -44,6 +44,7 @@ try {
   # Note: Do NOT enable IncludeNativeLibrariesForSelfExtract, so native DLLs load in-place
   # with zero extraction to C:\Users\...\AppData\Local\Temp\.net and instant startup.
   dotnet publish FSTempo.csproj -c Release -r win-x64 --no-self-contained `
+    -p:AssemblyName=FSTempo-test `
     -p:PublishSingleFile=true `
     -p:DebugType=none `
     -p:DebugSymbols=false `

@@ -48,10 +48,10 @@ npm run dev
 ### 一键打包 Windows 桌面版
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\build-test.ps1
+powershell -ExecutionPolicy Bypass -File .\scripts\build-release.ps1
 ```
 
-构建完成后，产物输出至 `release\FSTempo-test\`，双击其中的 `FSTempo-test.exe` 即可运行。
+构建完成后，产物输出至 `release\FSTempo-1.0.0\`（并同步生成压缩包），双击其中的 `FSTempo.exe` 即可运行。
 
 ## 开源协议
 
