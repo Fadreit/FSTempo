@@ -5,7 +5,7 @@
     <TargetFramework>net9.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
-    <AssemblyName>FSTempo-test</AssemblyName>
+    <AssemblyName>FSTempo</AssemblyName>
     <RootNamespace>FSTempo</RootNamespace>
     <ApplicationIcon>Assets\fstempo.ico</ApplicationIcon>
     <Nullable>enable</Nullable>

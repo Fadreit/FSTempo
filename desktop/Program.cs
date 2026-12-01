@@ -6,7 +6,7 @@ namespace FSTempo;
 
 internal static class Program
 {
-    private const string SingleInstanceMutexName = "Local\\FSTempo_Test_SingleInstance_Mutex";
+    private const string SingleInstanceMutexName = "Local\\FSTempo_SingleInstance_Mutex";
 
     [STAThread]
     private static int Main(string[] args)
