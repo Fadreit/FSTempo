@@ -1,0 +1,59 @@
+# Build & Release outputs
+/release/
+/dist/
+/build/
+
+# Local runtime data, databases, backups, and caches (anchored to avoid matching desktop/Data/ and frontend/src/data/)
+/data/
+/backups/
+/webview2/
+.fs-cache/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Binary & package artifacts
+*.exe
+*.msix
+*.apk
+*.aab
+*.zip
+*.7z
+*.pdb
+
+# Local private configs & internal docs (never commit to Git)
+local.properties
+LOCAL_DEV.md
+FS_ECOSYSTEM_GUIDE.md
+docs/DEVELOPMENT.md
+.env
+.env.*
+.gradle-home/
+.pub-cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# .NET Desktop & Backend
+desktop/bin/
+desktop/obj/
+desktop/wwwroot/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Editors, OS & Logs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
